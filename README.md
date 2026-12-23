@@ -46,9 +46,6 @@ Software engineer with professional experience in full-stack web development, ba
 |---|---|
 | [AI Local](https://github.com/thangngh/ai_local) | Local-first AI agent infrastructure and evaluation harnesses using Python, FastAPI and SQLite |
 | [AI Bedtime](https://github.com/thangngh/ai-bed) | Vietnamese AI storytelling application using React, NestJS and FastAPI |
-| [VoltFix Hub](https://github.com/thangngh/voltfix-hub) | Mobility service platform prototype |
-| [AT Affiliate](https://github.com/thangngh/at-affiliate) | Affiliate project repository |
-| [Financial Agent Simulator](https://github.com/thangngh/finan-agent-simulator) | Financial agent simulation project repository |
 
 ### Engineering Philosophy
 
